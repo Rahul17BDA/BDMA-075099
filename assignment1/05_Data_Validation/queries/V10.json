@@ -1,0 +1,33 @@
+[
+  {
+    "$match": {
+      "$expr": {
+        "$ne": [
+          "$payment.deposit",
+          {
+            "$multiply": [
+              {
+                "$convert": {
+                  "input": "$equipment.rate",
+                  "to": "int",
+                  "onError": null
+                }
+              },
+              2
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

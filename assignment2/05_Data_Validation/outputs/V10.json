@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "No",
+    "hours": 295,
+    "rentals": 0,
+    "min": 0,
+    "max": 0
+  },
+  {
+    "_id": "Yes",
+    "hours": 8465,
+    "rentals": 6172314,
+    "min": 2,
+    "max": 3556
+  }
+]

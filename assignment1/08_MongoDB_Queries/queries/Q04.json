@@ -1,0 +1,14 @@
+{
+  "filter": {},
+  "projection": {
+    "_id": 0,
+    "rentalId": 1,
+    "equipment.model": 1,
+    "pricing.amount": 1
+  },
+  "sort": {
+    "pricing.amount": -1,
+    "rentalId": 1
+  },
+  "limit": 5
+}

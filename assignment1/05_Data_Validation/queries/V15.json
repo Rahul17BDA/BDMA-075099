@@ -1,0 +1,39 @@
+[
+  {
+    "$match": {
+      "$or": [
+        {
+          "rentalId": {
+            "$not": {
+              "$regex": "^R[0-9]{4}$"
+            }
+          }
+        },
+        {
+          "customer.id": {
+            "$not": {
+              "$regex": "^C[0-9]{3}$"
+            }
+          }
+        },
+        {
+          "equipment.id": {
+            "$not": {
+              "$regex": "^E[0-9]{2}$"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

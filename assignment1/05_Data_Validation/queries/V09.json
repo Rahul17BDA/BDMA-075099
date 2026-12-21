@@ -1,0 +1,65 @@
+[
+  {
+    "$match": {
+      "$expr": {
+        "$or": [
+          {
+            "$ne": [
+              "$pricing.discountPct",
+              {
+                "$cond": [
+                  {
+                    "$gte": [
+                      "$pricing.days",
+                      5
+                    ]
+                  },
+                  10,
+                  0
+                ]
+              }
+            ]
+          },
+          {
+            "$ne": [
+              "$pricing.amount",
+              {
+                "$divide": [
+                  {
+                    "$multiply": [
+                      {
+                        "$convert": {
+                          "input": "$equipment.rate",
+                          "to": "int",
+                          "onError": null
+                        }
+                      },
+                      "$pricing.days",
+                      {
+                        "$subtract": [
+                          100,
+                          "$pricing.discountPct"
+                        ]
+                      }
+                    ]
+                  },
+                  100
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

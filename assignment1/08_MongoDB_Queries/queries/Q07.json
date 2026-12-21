@@ -1,0 +1,16 @@
+[
+  {
+    "$group": {
+      "_id": "$equipment.category",
+      "meanDays": {
+        "$avg": "$pricing.days"
+      }
+    }
+  },
+  {
+    "$sort": {
+      "meanDays": -1,
+      "_id": 1
+    }
+  }
+]

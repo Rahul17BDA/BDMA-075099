@@ -1,0 +1,72 @@
+[
+  {
+    "$match": {
+      "$expr": {
+        "$or": [
+          {
+            "$ne": [
+              {
+                "$dateDiff": {
+                  "startDate": {
+                    "$dateFromString": {
+                      "dateString": "$start",
+                      "format": "%Y-%m-%d",
+                      "onError": null,
+                      "onNull": null
+                    }
+                  },
+                  "endDate": {
+                    "$dateFromString": {
+                      "dateString": "$due",
+                      "format": "%Y-%m-%d",
+                      "onError": null,
+                      "onNull": null
+                    }
+                  },
+                  "unit": "day"
+                }
+              },
+              "$pricing.days"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$dateDiff": {
+                  "startDate": {
+                    "$dateFromString": {
+                      "dateString": "$due",
+                      "format": "%Y-%m-%d",
+                      "onError": null,
+                      "onNull": null
+                    }
+                  },
+                  "endDate": {
+                    "$dateFromString": {
+                      "dateString": "$returns.actual",
+                      "format": "%Y-%m-%d",
+                      "onError": null,
+                      "onNull": null
+                    }
+                  },
+                  "unit": "day"
+                }
+              },
+              "$returns.delay"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

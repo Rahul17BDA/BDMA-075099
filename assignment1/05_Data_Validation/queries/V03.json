@@ -1,0 +1,175 @@
+[
+  {
+    "$match": {
+      "$or": [
+        {
+          "_id": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "equipment.rate": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "pricing.days": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "pricing.discountPct": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "pricing.amount": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "returns.delay": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "payment.deposit": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "rentalId": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "start": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "due": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "customer.id": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "customer.city": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "customer.segment": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "equipment.id": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "equipment.category": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "equipment.model": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "returns.actual": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "returns.condition": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "payment.status": {
+            "$in": [
+              null,
+              ""
+            ]
+          }
+        },
+        {
+          "payment.method": {
+            "$exists": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

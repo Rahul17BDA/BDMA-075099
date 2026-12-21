@@ -1,0 +1,21 @@
+[
+  {
+    "$match": {
+      "returns.condition": "Damaged"
+    }
+  },
+  {
+    "$group": {
+      "_id": "$equipment.category",
+      "damaged": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$sort": {
+      "damaged": -1,
+      "_id": 1
+    }
+  }
+]

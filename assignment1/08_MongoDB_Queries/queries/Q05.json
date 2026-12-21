@@ -1,0 +1,16 @@
+[
+  {
+    "$group": {
+      "_id": "$customer.city",
+      "bookings": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$sort": {
+      "bookings": -1,
+      "_id": 1
+    }
+  }
+]

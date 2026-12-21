@@ -1,0 +1,7 @@
+const database=db.getSiblingDB('cinegear_rentals_db')
+if(database.getCollectionNames().includes('equipment_rentals_raw')) throw Error('Raw collection already exists')
+const data=JSON.parse(fs.readFileSync('02_Data/raw_data.json','utf8'))
+database.createCollection('equipment_rentals_raw')
+const result=database.equipment_rentals_raw.insertMany(data)
+fs.writeFileSync('05_Data_Validation/import.json',JSON.stringify(result,null,2))
+print(database.equipment_rentals_raw.countDocuments())

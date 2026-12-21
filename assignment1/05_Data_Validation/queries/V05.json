@@ -1,0 +1,219 @@
+[
+  {
+    "$match": {
+      "$expr": {
+        "$or": [
+          {
+            "$ne": [
+              {
+                "$type": "$_id"
+              },
+              "int"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$equipment.rate"
+              },
+              "int"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$pricing.days"
+              },
+              "int"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$pricing.discountPct"
+              },
+              "int"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$pricing.amount"
+              },
+              "int"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$returns.delay"
+              },
+              "int"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$payment.deposit"
+              },
+              "int"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$rentalId"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$start"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$due"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$customer.id"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$customer.segment"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$equipment.id"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$equipment.category"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$equipment.model"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$returns.actual"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$returns.condition"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$payment.status"
+              },
+              "string"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$equipment"
+              },
+              "object"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$pricing"
+              },
+              "object"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$returns"
+              },
+              "object"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$payment"
+              },
+              "object"
+            ]
+          },
+          {
+            "$ne": [
+              {
+                "$type": "$customer"
+              },
+              "object"
+            ]
+          },
+          {
+            "$not": [
+              {
+                "$in": [
+                  {
+                    "$type": "$customer.city"
+                  },
+                  [
+                    "missing",
+                    "string"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

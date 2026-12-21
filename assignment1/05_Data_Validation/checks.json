@@ -1,0 +1,17 @@
+{
+  "V01": "Source rows",
+  "V02": "Repeated IDs and distinct payloads excluding ingestion key",
+  "V03": "Required fields absent, blank or null",
+  "V04": "Optional null method on unpaid rental",
+  "V05": "Incorrect field types",
+  "V06": "Unknown categories or spellings",
+  "V07": "Invalid numerical bounds",
+  "V08": "Calendar or coverage errors",
+  "V09": "Amount or discount inconsistent",
+  "V10": "Deposit inconsistent",
+  "V11": "Payment method conflicts with status",
+  "V12": "Rental or delay differs from dates",
+  "V13": "Review unusually long rentals over seven days",
+  "V14": "City evidence for each customer",
+  "V15": "Malformed embedded or rental identifiers"
+}

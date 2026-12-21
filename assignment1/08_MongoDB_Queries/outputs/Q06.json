@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "Lighting",
+    "damaged": 5
+  },
+  {
+    "_id": "Lens",
+    "damaged": 4
+  },
+  {
+    "_id": "Stabilizer",
+    "damaged": 4
+  },
+  {
+    "_id": "Audio",
+    "damaged": 2
+  },
+  {
+    "_id": "Camera",
+    "damaged": 2
+  },
+  {
+    "_id": "Drone",
+    "damaged": 1
+  }
+]

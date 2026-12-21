@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "Camera",
+    "billed": 808200
+  },
+  {
+    "_id": "Drone",
+    "billed": 566100
+  },
+  {
+    "_id": "Lighting",
+    "billed": 252800
+  },
+  {
+    "_id": "Lens",
+    "billed": 183900
+  },
+  {
+    "_id": "Stabilizer",
+    "billed": 145560
+  },
+  {
+    "_id": "Audio",
+    "billed": 95940
+  }
+]

@@ -1,0 +1,6399 @@
+[
+  {
+    "_id": 1,
+    "rentalId": "R0001",
+    "start": "2025-01-03",
+    "due": "2025-01-08",
+    "customer": {
+      "id": "C047",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 27000
+    },
+    "returns": {
+      "actual": "2025-01-08",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 2,
+    "rentalId": "R0002",
+    "start": "2025-01-10",
+    "due": "2025-01-11",
+    "customer": {
+      "id": "C056",
+      "segment": "Creator",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1500
+    },
+    "returns": {
+      "actual": "2025-01-11",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 3,
+    "rentalId": "R0003",
+    "start": "2025-01-08",
+    "due": "2025-01-13",
+    "customer": {
+      "id": "C005",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-01-13",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 4,
+    "rentalId": "R0004",
+    "start": "2025-01-12",
+    "due": "2025-01-15",
+    "customer": {
+      "id": "C024",
+      "segment": "Creator"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 2700
+    },
+    "returns": {
+      "actual": "2025-01-15",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 5,
+    "rentalId": "R0005",
+    "start": "2025-01-04",
+    "due": "2025-01-06",
+    "customer": {
+      "id": "C024",
+      "segment": "Creator",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 2400
+    },
+    "returns": {
+      "actual": "2025-01-07",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 6,
+    "rentalId": "R0006",
+    "start": "2025-01-11",
+    "due": "2025-01-12",
+    "customer": {
+      "id": "C001",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-01-12",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 7,
+    "rentalId": "R0007",
+    "start": "2025-01-05",
+    "due": "2025-01-12",
+    "customer": {
+      "id": "C053",
+      "segment": "Production house",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 37800
+    },
+    "returns": {
+      "actual": "2025-01-12",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 8,
+    "rentalId": "R0008",
+    "start": "2025-01-11",
+    "due": "2025-01-13",
+    "customer": {
+      "id": "C009",
+      "segment": "Production house",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 3000
+    },
+    "returns": {
+      "actual": "2025-01-13",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 9,
+    "rentalId": "R0009",
+    "start": "2025-01-04",
+    "due": "2025-01-09",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-01-09",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 10,
+    "rentalId": "R0010",
+    "start": "2025-01-09",
+    "due": "2025-01-12",
+    "customer": {
+      "id": "C053",
+      "segment": "Production house",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 2700
+    },
+    "returns": {
+      "actual": "2025-01-12",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 11,
+    "rentalId": "R0011",
+    "start": "2025-01-07",
+    "due": "2025-01-08",
+    "customer": {
+      "id": "C040",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1200
+    },
+    "returns": {
+      "actual": "2025-01-08",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 12,
+    "rentalId": "R0012",
+    "start": "2025-01-09",
+    "due": "2025-01-13",
+    "customer": {
+      "id": "C053",
+      "segment": "Production house",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 18000
+    },
+    "returns": {
+      "actual": "2025-01-13",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 13,
+    "rentalId": "R0013",
+    "start": "2025-01-05",
+    "due": "2025-01-10",
+    "customer": {
+      "id": "C029",
+      "segment": "Production house",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": "6000"
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 27000
+    },
+    "returns": {
+      "actual": "2025-01-10",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 14,
+    "rentalId": "R0014",
+    "start": "2025-01-04",
+    "due": "2025-01-06",
+    "customer": {
+      "id": "C051",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E14",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 3000
+    },
+    "returns": {
+      "actual": "2025-01-06",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 15,
+    "rentalId": "R0015",
+    "start": "2025-01-11",
+    "due": "2025-01-14",
+    "customer": {
+      "id": "C058",
+      "segment": "Freelancer",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 6000
+    },
+    "returns": {
+      "actual": "2025-01-16",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 16,
+    "rentalId": "R0016",
+    "start": "2025-01-07",
+    "due": "2025-01-11",
+    "customer": {
+      "id": "C041",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 3600
+    },
+    "returns": {
+      "actual": "2025-01-11",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 17,
+    "rentalId": "R0017",
+    "start": "2025-01-04",
+    "due": "2025-01-10",
+    "customer": {
+      "id": "C054",
+      "segment": "Freelancer",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 6480
+    },
+    "returns": {
+      "actual": "2025-01-10",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 18,
+    "rentalId": "R0018",
+    "start": "2025-01-04",
+    "due": "2025-01-10",
+    "customer": {
+      "id": "C041",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 24300
+    },
+    "returns": {
+      "actual": "2025-01-10",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 19,
+    "rentalId": "R0019",
+    "start": "2025-02-04",
+    "due": "2025-02-09",
+    "customer": {
+      "id": "C020",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 20250
+    },
+    "returns": {
+      "actual": "2025-02-09",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 20,
+    "rentalId": "R0020",
+    "start": "2025-02-09",
+    "due": "2025-02-11",
+    "customer": {
+      "id": "C045",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 12000
+    },
+    "returns": {
+      "actual": "2025-02-11",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 21,
+    "rentalId": "R0021",
+    "start": "2025-02-04",
+    "due": "2025-02-05",
+    "customer": {
+      "id": "C012",
+      "segment": "Creator",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1500
+    },
+    "returns": {
+      "actual": "2025-02-05",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 22,
+    "rentalId": "R0022",
+    "start": "2025-02-05",
+    "due": "2025-02-11",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 10800
+    },
+    "returns": {
+      "actual": "2025-02-12",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 23,
+    "rentalId": "R0023",
+    "start": "2025-02-13",
+    "due": "2025-02-15",
+    "customer": {
+      "id": "C053",
+      "segment": "Production house",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 1800
+    },
+    "returns": {
+      "actual": "2025-02-15",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 24,
+    "rentalId": "R0024",
+    "start": "2025-02-10",
+    "due": "2025-02-14",
+    "customer": {
+      "id": "C056",
+      "segment": "Creator",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 4800
+    },
+    "returns": {
+      "actual": "2025-02-14",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 25,
+    "rentalId": "R0025",
+    "start": "2025-02-05",
+    "due": "2025-02-07",
+    "customer": {
+      "id": "C054",
+      "segment": "Freelancer"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-02-09",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 26,
+    "rentalId": "R0026",
+    "start": "2025-02-13",
+    "due": "2025-02-20",
+    "customer": {
+      "id": "C007",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 37800
+    },
+    "returns": {
+      "actual": "2025-02-21",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 27,
+    "rentalId": "R0027",
+    "start": "2025-02-09",
+    "due": "2025-02-14",
+    "customer": {
+      "id": "C046",
+      "segment": "Freelancer",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E14",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 6750
+    },
+    "returns": {
+      "actual": "2025-02-14",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 28,
+    "rentalId": "R0028",
+    "start": "2025-02-09",
+    "due": "2025-02-11",
+    "customer": {
+      "id": "C030",
+      "segment": "Freelancer",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 4000
+    },
+    "returns": {
+      "actual": "2025-02-11",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 29,
+    "rentalId": "R0029",
+    "start": "2025-02-10",
+    "due": "2025-02-17",
+    "customer": {
+      "id": "C015",
+      "segment": "Agency",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 5670
+    },
+    "returns": {
+      "actual": "2025-02-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 30,
+    "rentalId": "R0030",
+    "start": "2025-02-07",
+    "due": "2025-02-13",
+    "customer": {
+      "id": "C015",
+      "segment": "Agency",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 6480
+    },
+    "returns": {
+      "actual": "2025-02-13",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 31,
+    "rentalId": "R0031",
+    "start": "2025-02-09",
+    "due": "2025-02-14",
+    "customer": {
+      "id": "C054",
+      "segment": "Freelancer",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 20250
+    },
+    "returns": {
+      "actual": "2025-02-15",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 32,
+    "rentalId": "R0032",
+    "start": "2025-02-08",
+    "due": "2025-02-10",
+    "customer": {
+      "id": "C052",
+      "segment": "Creator",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": " camera ",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 12000
+    },
+    "returns": {
+      "actual": "2025-02-10",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 33,
+    "rentalId": "R0033",
+    "start": "2025-02-09",
+    "due": "2025-02-13",
+    "customer": {
+      "id": "C002",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 6000
+    },
+    "returns": {
+      "actual": "2025-02-13",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 34,
+    "rentalId": "R0034",
+    "start": "2025-02-08",
+    "due": "2025-02-14",
+    "customer": {
+      "id": "C060",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 10800
+    },
+    "returns": {
+      "actual": "2025-02-14",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 35,
+    "rentalId": "R0035",
+    "start": "2025-02-07",
+    "due": "2025-02-10",
+    "customer": {
+      "id": "C046",
+      "segment": "Freelancer",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 2700
+    },
+    "returns": {
+      "actual": "2025-02-10",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 36,
+    "rentalId": "R0036",
+    "start": "2025-02-12",
+    "due": "2025-02-17",
+    "customer": {
+      "id": "C019",
+      "segment": "Agency",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 5400
+    },
+    "returns": {
+      "actual": "2025-02-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 37,
+    "rentalId": "R0037",
+    "start": "2025-03-12",
+    "due": "2025-03-18",
+    "customer": {
+      "id": "C012",
+      "segment": "Creator",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 6480
+    },
+    "returns": {
+      "actual": "2025-03-18",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 38,
+    "rentalId": "R0038",
+    "start": "2025-03-09",
+    "due": "2025-03-16",
+    "customer": {
+      "id": "C017",
+      "segment": "Production house",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 28350
+    },
+    "returns": {
+      "actual": "2025-03-16",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 39,
+    "rentalId": "R0039",
+    "start": "2025-03-17",
+    "due": "2025-03-18",
+    "customer": {
+      "id": "C051",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 6000
+    },
+    "returns": {
+      "actual": "2025-03-18",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 40,
+    "rentalId": "R0040",
+    "start": "2025-03-14",
+    "due": "2025-03-19",
+    "customer": {
+      "id": "C002",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E14",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 6750
+    },
+    "returns": {
+      "actual": "2025-03-19",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 41,
+    "rentalId": "R0041",
+    "start": "2025-03-15",
+    "due": "2025-03-22",
+    "customer": {
+      "id": "C028",
+      "segment": "Creator",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 12600
+    },
+    "returns": {
+      "actual": "2025-03-22",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 42,
+    "rentalId": "R0042",
+    "start": "2025-03-16",
+    "due": "2025-03-20",
+    "customer": {
+      "id": "C019",
+      "segment": "Agency",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 3600
+    },
+    "returns": {
+      "actual": "2025-03-20",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 43,
+    "rentalId": "R0043",
+    "start": "2025-03-13",
+    "due": "2025-03-14",
+    "customer": {
+      "id": "C025",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1200
+    },
+    "returns": {
+      "actual": "2025-03-14",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 44,
+    "rentalId": "R0044",
+    "start": "2025-03-16",
+    "due": "2025-03-17",
+    "customer": {
+      "id": "C030",
+      "segment": "Freelancer",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-03-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 45,
+    "rentalId": "R0045",
+    "start": "2025-03-17",
+    "due": "2025-03-19",
+    "customer": {
+      "id": "C056",
+      "segment": "Creator",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 12000
+    },
+    "returns": {
+      "actual": "2025-03-19",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 46,
+    "rentalId": "R0046",
+    "start": "2025-03-11",
+    "due": "2025-03-17",
+    "customer": {
+      "id": "C006",
+      "segment": "Freelancer",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 8100
+    },
+    "returns": {
+      "actual": "2025-03-17",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 47,
+    "rentalId": "R0047",
+    "start": "2025-03-12",
+    "due": "2025-03-13",
+    "customer": {
+      "id": "C019",
+      "segment": "Agency",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 2000
+    },
+    "returns": {
+      "actual": "2025-03-13",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 48,
+    "rentalId": "R0048",
+    "start": "2025-03-11",
+    "due": "2025-03-13",
+    "customer": {
+      "id": "C052",
+      "segment": "Creator",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 1800
+    },
+    "returns": {
+      "actual": "2025-03-13",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 49,
+    "rentalId": "R0049",
+    "start": "2025-03-16",
+    "due": "2025-03-23",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 7560
+    },
+    "returns": {
+      "actual": "2025-03-24",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 50,
+    "rentalId": "R0050",
+    "start": "2025-03-16",
+    "due": "2025-03-21",
+    "customer": {
+      "id": "C001",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 20250
+    },
+    "returns": {
+      "actual": "2025-03-21",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": -9000
+    }
+  },
+  {
+    "_id": 51,
+    "rentalId": "R0051",
+    "start": "2025-03-09",
+    "due": "2025-03-14",
+    "customer": {
+      "id": "C007",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 27000
+    },
+    "returns": {
+      "actual": "2025-03-16",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 52,
+    "rentalId": "R0052",
+    "start": "2025-03-13",
+    "due": "2025-03-16",
+    "customer": {
+      "id": "C020",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-03-16",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 53,
+    "rentalId": "R0053",
+    "start": "2025-03-16",
+    "due": "2025-03-20",
+    "customer": {
+      "id": "C020",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 8000
+    },
+    "returns": {
+      "actual": "2025-03-20",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 54,
+    "rentalId": "R0054",
+    "start": "2025-03-11",
+    "due": "2025-03-12",
+    "customer": {
+      "id": "C003",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 900
+    },
+    "returns": {
+      "actual": "2025-03-12",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 55,
+    "rentalId": "R0055",
+    "start": "2025-04-13",
+    "due": "2025-04-16",
+    "customer": {
+      "id": "C006",
+      "segment": "Freelancer",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 2700
+    },
+    "returns": {
+      "actual": "2025-04-16",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 56,
+    "rentalId": "R0056",
+    "start": "2025-04-07",
+    "due": "2025-04-08",
+    "customer": {
+      "id": "C039",
+      "segment": "Agency",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1200
+    },
+    "returns": {
+      "actual": "2025-04-08",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 57,
+    "rentalId": "R0057",
+    "start": "2025-04-11",
+    "due": "2025-04-12",
+    "customer": {
+      "id": "C033",
+      "segment": "Production house",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-04-12",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 58,
+    "rentalId": "R0058",
+    "start": "2025-04-10",
+    "due": "2025-04-17",
+    "customer": {
+      "id": "C050",
+      "segment": "Freelancer",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": " camera ",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 37800
+    },
+    "returns": {
+      "actual": "2025-04-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 59,
+    "rentalId": "R0059",
+    "start": "2025-04-16",
+    "due": "2025-04-17",
+    "customer": {
+      "id": "C036",
+      "segment": "Creator",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1500
+    },
+    "returns": {
+      "actual": "2025-04-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 60,
+    "rentalId": "R0060",
+    "start": "2025-04-15",
+    "due": "2025-04-17",
+    "customer": {
+      "id": "C047",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 4000
+    },
+    "returns": {
+      "actual": "2025-04-19",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 61,
+    "rentalId": "R0061",
+    "start": "2025-04-10",
+    "due": "2025-04-11",
+    "customer": {
+      "id": "C035",
+      "segment": "Agency",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 900
+    },
+    "returns": {
+      "actual": "2025-04-11",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 62,
+    "rentalId": "R0062",
+    "start": "2025-04-18",
+    "due": "2025-04-25",
+    "customer": {
+      "id": "C050",
+      "segment": "Freelancer",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 7560
+    },
+    "returns": {
+      "actual": "2025-04-26",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 63,
+    "rentalId": "R0063",
+    "start": "2025-04-08",
+    "due": "2025-04-09",
+    "customer": {
+      "id": "C027",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-04-09",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 64,
+    "rentalId": "R0064",
+    "start": "2025-04-08",
+    "due": "2025-04-12",
+    "customer": {
+      "id": "C048",
+      "segment": "Creator",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 24000
+    },
+    "returns": {
+      "actual": "2025-04-12",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 65,
+    "rentalId": "R0065",
+    "start": "2025-04-18",
+    "due": "2025-04-25",
+    "customer": {
+      "id": "C014",
+      "segment": "Freelancer"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 9450
+    },
+    "returns": {
+      "actual": "2025-04-25",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 66,
+    "rentalId": "R0066",
+    "start": "2025-04-15",
+    "due": "2025-04-20",
+    "customer": {
+      "id": "C038",
+      "segment": "Freelancer",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-04-20",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 67,
+    "rentalId": "R0067",
+    "start": "2025-04-07",
+    "due": "2025-04-12",
+    "customer": {
+      "id": "C058",
+      "segment": "Freelancer",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 4050
+    },
+    "returns": {
+      "actual": "2025-04-13",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 68,
+    "rentalId": "R0068",
+    "start": "2025-04-10",
+    "due": "2025-04-17",
+    "customer": {
+      "id": "C003",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 7560
+    },
+    "returns": {
+      "actual": "2025-04-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 69,
+    "rentalId": "R0069",
+    "start": "2025-04-15",
+    "due": "2025-04-21",
+    "customer": {
+      "id": "C048",
+      "segment": "Creator",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 24300
+    },
+    "returns": {
+      "actual": "2025-04-21",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 70,
+    "rentalId": "R0070",
+    "start": "2025-04-15",
+    "due": "2025-04-22",
+    "customer": {
+      "id": "C043",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 37800
+    },
+    "returns": {
+      "actual": "2025-04-24",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 71,
+    "rentalId": "R0071",
+    "start": "2025-04-08",
+    "due": "2025-04-10",
+    "customer": {
+      "id": "C041",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E14",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 3000
+    },
+    "returns": {
+      "actual": "2025-04-10",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 72,
+    "rentalId": "R0072",
+    "start": "2025-04-11",
+    "due": "2025-04-18",
+    "customer": {
+      "id": "C044",
+      "segment": "Creator",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 12600
+    },
+    "returns": {
+      "actual": "2025-04-18",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 73,
+    "rentalId": "R0073",
+    "start": "2025-05-17",
+    "due": "2025-05-24",
+    "customer": {
+      "id": "C007",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 12600
+    },
+    "returns": {
+      "actual": "2025-05-26",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 74,
+    "rentalId": "R0074",
+    "start": "2025-05-16",
+    "due": "2025-05-18",
+    "customer": {
+      "id": "C011",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 1800
+    },
+    "returns": {
+      "actual": "2025-05-20",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 75,
+    "rentalId": "R0075",
+    "start": "2025-05-09",
+    "due": "2025-05-14",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 5400
+    },
+    "returns": {
+      "actual": "2025-05-15",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 76,
+    "rentalId": "R0076",
+    "start": "2025-05-16",
+    "due": "2025-05-22",
+    "customer": {
+      "id": "C025",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 24300
+    },
+    "returns": {
+      "actual": "2025-05-22",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 77,
+    "rentalId": "R0077",
+    "start": "2025-05-11",
+    "due": "2025-05-17",
+    "customer": {
+      "id": "C010",
+      "segment": "Freelancer",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 32400
+    },
+    "returns": {
+      "actual": "2025-05-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 78,
+    "rentalId": "R0078",
+    "start": "2025-05-09",
+    "due": "2025-05-13",
+    "customer": {
+      "id": "C049",
+      "segment": "Production house",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 6000
+    },
+    "returns": {
+      "actual": "2025-05-13",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 79,
+    "rentalId": "R0079",
+    "start": "2025-05-10",
+    "due": "2025-05-17",
+    "customer": {
+      "id": "C018",
+      "segment": "Freelancer",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 12600
+    },
+    "returns": {
+      "actual": "2025-05-19",
+      "delay": 2,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 80,
+    "rentalId": "R0080",
+    "start": "2025-05-12",
+    "due": "2025-05-16",
+    "customer": {
+      "id": "C051",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 3600
+    },
+    "returns": {
+      "actual": "2025-05-18",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 81,
+    "rentalId": "R0081",
+    "start": "2025-05-14",
+    "due": "2025-05-28",
+    "customer": {
+      "id": "C032",
+      "segment": "Creator",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 14,
+      "discountPct": 10,
+      "amount": 15120
+    },
+    "returns": {
+      "actual": "2025-05-28",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 82,
+    "rentalId": "R0082",
+    "start": "2025-05-20",
+    "due": "2025-05-21",
+    "customer": {
+      "id": "C060",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-05-21",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 83,
+    "rentalId": "R0083",
+    "start": "2025-05-15",
+    "due": "2025-05-21",
+    "customer": {
+      "id": "C003",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 32400
+    },
+    "returns": {
+      "actual": "2025-05-21",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 84,
+    "rentalId": "R0084",
+    "start": "2025-05-13",
+    "due": "2025-05-19",
+    "customer": {
+      "id": "C048",
+      "segment": "Creator",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E14",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 8100
+    },
+    "returns": {
+      "actual": "2025-05-19",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 85,
+    "rentalId": "R0085",
+    "start": "2025-05-10",
+    "due": "2025-05-15",
+    "customer": {
+      "id": "C045",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-05-15",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 86,
+    "rentalId": "R0086",
+    "start": "2025-05-17",
+    "due": "2025-05-19",
+    "customer": {
+      "id": "C023",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 1800
+    },
+    "returns": {
+      "actual": "2025-05-20",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 87,
+    "rentalId": "R0087",
+    "start": "2025-05-16",
+    "due": "2025-05-17",
+    "customer": {
+      "id": "C035",
+      "segment": "Agency",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1200
+    },
+    "returns": {
+      "actual": "2025-05-19",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 88,
+    "rentalId": "R0088",
+    "start": "2025-05-20",
+    "due": "2025-05-25",
+    "customer": {
+      "id": "C004",
+      "segment": "Creator",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 20250
+    },
+    "returns": {
+      "actual": "2025-05-25",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 89,
+    "rentalId": "R0089",
+    "start": "2025-05-11",
+    "due": "2025-05-17",
+    "customer": {
+      "id": "C005",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 32400
+    },
+    "returns": {
+      "actual": "2025-05-18",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": -12000
+    }
+  },
+  {
+    "_id": 90,
+    "rentalId": "R0090",
+    "start": "2025-05-19",
+    "due": "2025-05-22",
+    "customer": {
+      "id": "C038",
+      "segment": "Freelancer",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-05-22",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 91,
+    "rentalId": "R0091",
+    "start": "2025-06-10",
+    "due": "2025-06-17",
+    "customer": {
+      "id": "C041",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 9450
+    },
+    "returns": {
+      "actual": "2025-06-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 92,
+    "rentalId": "R0092",
+    "start": "2025-06-17",
+    "due": "2025-06-22",
+    "customer": {
+      "id": "C032",
+      "segment": "Creator",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-06-22",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 93,
+    "rentalId": "R0093",
+    "start": "2025-06-14",
+    "due": "2025-06-20",
+    "customer": {
+      "id": "C051",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 4860
+    },
+    "returns": {
+      "actual": "2025-06-20",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 94,
+    "rentalId": "R0094",
+    "start": "2025-06-18",
+    "due": "2025-06-19",
+    "customer": {
+      "id": "C014",
+      "segment": "Freelancer",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": "1200"
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1200
+    },
+    "returns": {
+      "actual": "2025-06-19",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 95,
+    "rentalId": "R0095",
+    "start": "2025-06-19",
+    "due": "2025-06-26",
+    "customer": {
+      "id": "C056",
+      "segment": "Creator",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 28350
+    },
+    "returns": {
+      "actual": "2025-06-26",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 96,
+    "rentalId": "R0096",
+    "start": "2025-06-16",
+    "due": "2025-06-20",
+    "customer": {
+      "id": "C010",
+      "segment": "Freelancer",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 24000
+    },
+    "returns": {
+      "actual": "2025-06-20",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 97,
+    "rentalId": "R0097",
+    "start": "2025-06-13",
+    "due": "2025-06-17",
+    "customer": {
+      "id": "C037",
+      "segment": "Production house",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E14",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 6000
+    },
+    "returns": {
+      "actual": "2025-06-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 98,
+    "rentalId": "R0098",
+    "start": "2025-06-20",
+    "due": "2025-06-23",
+    "customer": {
+      "id": "C001",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 6000
+    },
+    "returns": {
+      "actual": "2025-06-23",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 99,
+    "rentalId": "R0099",
+    "start": "2025-06-21",
+    "due": "2025-06-23",
+    "customer": {
+      "id": "C050",
+      "segment": "Freelancer",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 1800
+    },
+    "returns": {
+      "actual": "2025-06-23",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 100,
+    "rentalId": "R0100",
+    "start": "2025-06-16",
+    "due": "2025-06-21",
+    "customer": {
+      "id": "C030",
+      "segment": "Freelancer",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 5400
+    },
+    "returns": {
+      "actual": "2025-06-21",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 101,
+    "rentalId": "R0101",
+    "start": "2025-06-15",
+    "due": "2025-06-20",
+    "customer": {
+      "id": "C047",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 20250
+    },
+    "returns": {
+      "actual": "2025-06-20",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 102,
+    "rentalId": "R0102",
+    "start": "2025-06-12",
+    "due": "2025-02-30",
+    "customer": {
+      "id": "C009",
+      "segment": "Production house",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 32400
+    },
+    "returns": {
+      "actual": "2025-06-18",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 103,
+    "rentalId": "R0103",
+    "start": "2025-06-16",
+    "due": "2025-06-19",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-06-19",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 104,
+    "rentalId": "R0104",
+    "start": "2025-06-16",
+    "due": "2025-06-18",
+    "customer": {
+      "id": "C024",
+      "segment": "Creator",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 4000
+    },
+    "returns": {
+      "actual": "2025-06-18",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 105,
+    "rentalId": "R0105",
+    "start": "2025-06-19",
+    "due": "2025-06-22",
+    "customer": {
+      "id": "C031",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 2700
+    },
+    "returns": {
+      "actual": "2025-06-22",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 106,
+    "rentalId": "R0106",
+    "start": "2025-06-11",
+    "due": "2025-06-13",
+    "customer": {
+      "id": "C007",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 2400
+    },
+    "returns": {
+      "actual": "2025-06-15",
+      "delay": 2,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 107,
+    "rentalId": "R0107",
+    "start": "2025-06-18",
+    "due": "2025-06-25",
+    "customer": {
+      "id": "C024",
+      "segment": "Creator",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 28350
+    },
+    "returns": {
+      "actual": "2025-06-25",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 108,
+    "rentalId": "R0108",
+    "start": "2025-06-19",
+    "due": "2025-06-21",
+    "customer": {
+      "id": "C007",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 12000
+    },
+    "returns": {
+      "actual": "2025-06-21",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 109,
+    "rentalId": "R0109",
+    "start": "2025-07-22",
+    "due": "2025-07-24",
+    "customer": {
+      "id": "C032",
+      "segment": "Creator",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 12000
+    },
+    "returns": {
+      "actual": "2025-07-24",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 110,
+    "rentalId": "R0110",
+    "start": "2025-07-16",
+    "due": "2025-07-23",
+    "customer": {
+      "id": "C049",
+      "segment": "Production house",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E14",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 9450
+    },
+    "returns": {
+      "actual": "2025-07-24",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 111,
+    "rentalId": "R0111",
+    "start": "2025-07-22",
+    "due": "2025-07-23",
+    "customer": {
+      "id": "C031",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 2000
+    },
+    "returns": {
+      "actual": "2025-07-23",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 112,
+    "rentalId": "R0112",
+    "start": "2025-07-18",
+    "due": "2025-07-19",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 900
+    },
+    "returns": {
+      "actual": "2025-07-20",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 113,
+    "rentalId": "R0113",
+    "start": "2025-07-14",
+    "due": "2025-07-20",
+    "customer": {
+      "id": "C032",
+      "segment": "Creator",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 6480
+    },
+    "returns": {
+      "actual": "2025-07-20",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 114,
+    "rentalId": "R0114",
+    "start": "2025-07-13",
+    "due": "2025-07-15",
+    "customer": {
+      "id": "C022",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-07-15",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 115,
+    "rentalId": "R0115",
+    "start": "2025-07-13",
+    "due": "2025-07-15",
+    "customer": {
+      "id": "C002",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 12000
+    },
+    "returns": {
+      "actual": "2025-07-15",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 116,
+    "rentalId": "R0116",
+    "start": "2025-07-18",
+    "due": "2025-07-22",
+    "customer": {
+      "id": "C036",
+      "segment": "Creator",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 6000
+    },
+    "returns": {
+      "actual": "2025-07-24",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 117,
+    "rentalId": "R0117",
+    "start": "2025-07-20",
+    "due": "2025-07-26",
+    "customer": {
+      "id": "C060",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 11300
+    },
+    "returns": {
+      "actual": "2025-07-26",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 118,
+    "rentalId": "R0118",
+    "start": "2025-07-18",
+    "due": "2025-07-19",
+    "customer": {
+      "id": "C023",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 900
+    },
+    "returns": {
+      "actual": "2025-07-19",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 119,
+    "rentalId": "R0119",
+    "start": "2025-07-18",
+    "due": "2025-07-19",
+    "customer": {
+      "id": "C047",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1200
+    },
+    "returns": {
+      "actual": "2025-07-19",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 120,
+    "rentalId": "R0120",
+    "start": "2025-07-18",
+    "due": "2025-07-21",
+    "customer": {
+      "id": "C048",
+      "segment": "Creator",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 13500
+    },
+    "returns": {
+      "actual": "2025-07-21",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 121,
+    "rentalId": "R0121",
+    "start": "2025-07-12",
+    "due": "2025-07-14",
+    "customer": {
+      "id": "C058",
+      "segment": "Freelancer",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 12000
+    },
+    "returns": {
+      "actual": "2025-07-14",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 122,
+    "rentalId": "R0122",
+    "start": "2025-07-15",
+    "due": "2025-07-19",
+    "customer": {
+      "id": "C053",
+      "segment": "Production house",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 6000
+    },
+    "returns": {
+      "actual": "2025-07-19",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 123,
+    "rentalId": "R0123",
+    "start": "2025-07-12",
+    "due": "2025-07-17",
+    "customer": {
+      "id": "C055",
+      "segment": "Agency",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-07-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 124,
+    "rentalId": "R0124",
+    "start": "2025-07-14",
+    "due": "2025-07-19",
+    "customer": {
+      "id": "C007",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 4050
+    },
+    "returns": {
+      "actual": "2025-07-19",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 125,
+    "rentalId": "R0125",
+    "start": "2025-07-21",
+    "due": "2025-07-26",
+    "customer": {
+      "id": "C060",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 5400
+    },
+    "returns": {
+      "actual": "2025-07-26",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 126,
+    "rentalId": "R0126",
+    "start": "2025-07-13",
+    "due": "2025-07-16",
+    "customer": {
+      "id": "C041",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 13500
+    },
+    "returns": {
+      "actual": "2025-07-16",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 127,
+    "rentalId": "R0127",
+    "start": "2025-08-22",
+    "due": "2025-08-28",
+    "customer": {
+      "id": "C037",
+      "segment": "Production house",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 24300
+    },
+    "returns": {
+      "actual": "2025-08-28",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 128,
+    "rentalId": "R0128",
+    "start": "2025-08-19",
+    "due": "2025-08-25",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 32400
+    },
+    "returns": {
+      "actual": "2025-08-25",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 129,
+    "rentalId": "R0129",
+    "start": "2025-08-24",
+    "due": "2025-08-27",
+    "customer": {
+      "id": "C052",
+      "segment": "Creator",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-08-27",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 130,
+    "rentalId": "R0130",
+    "start": "2025-08-20",
+    "due": "2025-08-23",
+    "customer": {
+      "id": "C025",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 6000
+    },
+    "returns": {
+      "actual": "2025-08-23",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 131,
+    "rentalId": "R0131",
+    "start": "2025-08-21",
+    "due": "2025-08-28",
+    "customer": {
+      "id": "C049",
+      "segment": "Production house",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 5670
+    },
+    "returns": {
+      "actual": "2025-08-29",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 132,
+    "rentalId": "R0132",
+    "start": "2025-08-14",
+    "due": "2025-08-18",
+    "customer": {
+      "id": "C058",
+      "segment": "Freelancer",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 4800
+    },
+    "returns": {
+      "actual": "2025-08-19",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 133,
+    "rentalId": "R0133",
+    "start": "2025-08-13",
+    "due": "2025-08-18",
+    "customer": {
+      "id": "C021",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 20250
+    },
+    "returns": {
+      "actual": "2025-08-18",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 134,
+    "rentalId": "R0134",
+    "start": "2025-08-18",
+    "due": "2025-08-24",
+    "customer": {
+      "id": "C019",
+      "segment": "Agency",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 32400
+    },
+    "returns": {
+      "actual": "2025-08-24",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 135,
+    "rentalId": "R0135",
+    "start": "2025-08-23",
+    "due": "2025-08-29",
+    "customer": {
+      "id": "C044",
+      "segment": "Creator",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 8100
+    },
+    "returns": {
+      "actual": "2025-08-29",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 136,
+    "rentalId": "R0136",
+    "start": "2025-08-22",
+    "due": "2025-08-23",
+    "customer": {
+      "id": "C011",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 2000
+    },
+    "returns": {
+      "actual": "2025-08-23",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 137,
+    "rentalId": "R0137",
+    "start": "2025-08-17",
+    "due": "2025-08-21",
+    "customer": {
+      "id": "C016",
+      "segment": "Creator",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 3600
+    },
+    "returns": {
+      "actual": "2025-08-21",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 138,
+    "rentalId": "R0138",
+    "start": "2025-08-20",
+    "due": "2025-08-27",
+    "customer": {
+      "id": "C011",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 7560
+    },
+    "returns": {
+      "actual": "2025-08-27",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 139,
+    "rentalId": "R0139",
+    "start": "2025-08-15",
+    "due": "2025-08-19",
+    "customer": {
+      "id": "C031",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 18000
+    },
+    "returns": {
+      "actual": "2025-08-20",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 140,
+    "rentalId": "R0140",
+    "start": "2025-08-15",
+    "due": "2025-08-18",
+    "customer": {
+      "id": "C022",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 18000
+    },
+    "returns": {
+      "actual": "2025-08-19",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 141,
+    "rentalId": "R0141",
+    "start": "2025-08-21",
+    "due": "2025-08-24",
+    "customer": {
+      "id": "C036",
+      "segment": "Creator",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E14",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-08-24",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 142,
+    "rentalId": "R0142",
+    "start": "2025-08-17",
+    "due": "2025-08-24",
+    "customer": {
+      "id": "C014",
+      "segment": "Freelancer",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 12600
+    },
+    "returns": {
+      "actual": "2025-08-25",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 143,
+    "rentalId": "R0143",
+    "start": "2025-08-17",
+    "due": "2025-08-19",
+    "customer": {
+      "id": "C039",
+      "segment": "Agency",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 1800
+    },
+    "returns": {
+      "actual": "2025-08-19",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 144,
+    "rentalId": "R0144",
+    "start": "2025-08-18",
+    "due": "2025-08-23",
+    "customer": {
+      "id": "C041",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 5400
+    },
+    "returns": {
+      "actual": "2025-08-23",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 145,
+    "rentalId": "R0145",
+    "start": "2025-09-23",
+    "due": "2025-09-25",
+    "customer": {
+      "id": "C014",
+      "segment": "Freelancer",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 2400
+    },
+    "returns": {
+      "actual": "2025-09-25",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 146,
+    "rentalId": "R0146",
+    "start": "2025-09-18",
+    "due": "2025-09-21",
+    "customer": {
+      "id": "C041",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 13500
+    },
+    "returns": {
+      "actual": "2025-09-23",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 147,
+    "rentalId": "R0147",
+    "start": "2025-09-16",
+    "due": "2025-09-18",
+    "customer": {
+      "id": "C011",
+      "segment": "Agency",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 12000
+    },
+    "returns": {
+      "actual": "2025-09-18",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 148,
+    "rentalId": "R0148",
+    "start": "2025-09-17",
+    "due": "2025-09-24",
+    "customer": {
+      "id": "C002",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 9450
+    },
+    "returns": {
+      "actual": "2025-09-24",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 149,
+    "rentalId": "R0149",
+    "start": "2025-09-15",
+    "due": "2025-09-16",
+    "customer": {
+      "id": "C022",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 2000
+    },
+    "returns": {
+      "actual": "2025-09-16",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 150,
+    "rentalId": "R0150",
+    "start": "2025-09-23",
+    "due": "2025-09-30",
+    "customer": {
+      "id": "C034",
+      "segment": "Freelancer",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 5670
+    },
+    "returns": {
+      "actual": "2025-09-30",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 151,
+    "rentalId": "R0151",
+    "start": "2025-09-15",
+    "due": "2025-09-21",
+    "customer": {
+      "id": "C056",
+      "segment": "Creator",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 6480
+    },
+    "returns": {
+      "actual": "2025-09-21",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 152,
+    "rentalId": "R0152",
+    "start": "2025-09-15",
+    "due": "2025-09-19",
+    "customer": {
+      "id": "C054",
+      "segment": "Freelancer",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 18000
+    },
+    "returns": {
+      "actual": "2025-09-20",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 153,
+    "rentalId": "R0153",
+    "start": "2025-09-19",
+    "due": "2025-09-25",
+    "customer": {
+      "id": "C054",
+      "segment": "Freelancer",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 32400
+    },
+    "returns": {
+      "actual": "2025-09-25",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 154,
+    "rentalId": "R0154",
+    "start": "2025-09-17",
+    "due": "2025-09-23",
+    "customer": {
+      "id": "C017",
+      "segment": "Production house",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E14",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 8100
+    },
+    "returns": {
+      "actual": "2025-09-23",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 155,
+    "rentalId": "R0155",
+    "start": "2025-09-19",
+    "due": "2025-09-22",
+    "customer": {
+      "id": "C037",
+      "segment": "Production house",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 6000
+    },
+    "returns": {
+      "actual": "2025-09-24",
+      "delay": 2,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 156,
+    "rentalId": "R0156",
+    "start": "2025-09-22",
+    "due": "2025-09-27",
+    "customer": {
+      "id": "C048",
+      "segment": "Creator",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 4050
+    },
+    "returns": {
+      "actual": "2025-09-27",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 157,
+    "rentalId": "R0157",
+    "start": "2025-09-23",
+    "due": "2025-09-24",
+    "customer": {
+      "id": "C057",
+      "segment": "Production house",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1200
+    },
+    "returns": {
+      "actual": "2025-09-24",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 158,
+    "rentalId": "R0158",
+    "start": "2025-09-15",
+    "due": "2025-09-20",
+    "customer": {
+      "id": "C017",
+      "segment": "Production house",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 20250
+    },
+    "returns": {
+      "actual": "2025-09-20",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 159,
+    "rentalId": "R0159",
+    "start": "2025-09-16",
+    "due": "2025-09-21",
+    "customer": {
+      "id": "C022",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 27000
+    },
+    "returns": {
+      "actual": "2025-09-21",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 160,
+    "rentalId": "R0160",
+    "start": "2025-09-21",
+    "due": "2025-09-26",
+    "customer": {
+      "id": "C020",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 6750
+    },
+    "returns": {
+      "actual": "2025-09-28",
+      "delay": 2,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 161,
+    "rentalId": "R0161",
+    "start": "2025-09-20",
+    "due": "2025-09-25",
+    "customer": {
+      "id": "C015",
+      "segment": "Agency",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-09-25",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 162,
+    "rentalId": "R0162",
+    "start": "2025-09-18",
+    "due": "2025-09-23",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 4050
+    },
+    "returns": {
+      "actual": "2025-09-23",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 163,
+    "rentalId": "R0163",
+    "start": "2025-10-17",
+    "due": "2025-10-19",
+    "customer": {
+      "id": "C005",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 1800
+    },
+    "returns": {
+      "actual": "2025-10-19",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 164,
+    "rentalId": "R0164",
+    "start": "2025-10-24",
+    "due": "2025-10-27",
+    "customer": {
+      "id": "C021",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 3600
+    },
+    "returns": {
+      "actual": "2025-10-27",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 165,
+    "rentalId": "R0165",
+    "start": "2025-10-25",
+    "due": "2025-10-28",
+    "customer": {
+      "id": "C001",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 13500
+    },
+    "returns": {
+      "actual": "2025-10-28",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 166,
+    "rentalId": "R0166",
+    "start": "2025-10-17",
+    "due": "2025-10-23",
+    "customer": {
+      "id": "C003",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 32900
+    },
+    "returns": {
+      "actual": "2025-10-23",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 167,
+    "rentalId": "R0167",
+    "start": "2025-10-22",
+    "due": "2025-10-25",
+    "customer": {
+      "id": "C029",
+      "segment": "Production house",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E14",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-10-25",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 168,
+    "rentalId": "R0168",
+    "start": "2025-10-26",
+    "due": "2025-10-28",
+    "customer": {
+      "id": "C047",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 4000
+    },
+    "returns": {
+      "actual": "2025-10-28",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 169,
+    "rentalId": "R0169",
+    "start": "2025-10-24",
+    "due": "2025-10-25",
+    "customer": {
+      "id": "C045",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 900
+    },
+    "returns": {
+      "actual": "2025-10-25",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 170,
+    "rentalId": "R0170",
+    "start": "2025-10-27",
+    "due": "2025-10-28",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 1200
+    },
+    "returns": {
+      "actual": "2025-10-28",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 171,
+    "rentalId": "R0171",
+    "start": "2025-10-26",
+    "due": "2025-10-30",
+    "customer": {
+      "id": "C025",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 18000
+    },
+    "returns": {
+      "actual": "2025-10-31",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 172,
+    "rentalId": "R0172",
+    "start": "2025-10-19",
+    "due": "2025-10-24",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 27000
+    },
+    "returns": {
+      "actual": "2025-10-24",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 173,
+    "rentalId": "R0173",
+    "start": "2025-10-26",
+    "due": "2025-10-29",
+    "customer": {
+      "id": "C037",
+      "segment": "Production house",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-10-29",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 174,
+    "rentalId": "R0174",
+    "start": "2025-10-23",
+    "due": "2025-10-30",
+    "customer": {
+      "id": "C043",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 12600
+    },
+    "returns": {
+      "actual": "2025-10-30",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 175,
+    "rentalId": "R0175",
+    "start": "2025-10-17",
+    "due": "2025-10-20",
+    "customer": {
+      "id": "C018",
+      "segment": "Freelancer",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 2700
+    },
+    "returns": {
+      "actual": "2025-10-20",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 176,
+    "rentalId": "R0176",
+    "start": "2025-10-21",
+    "due": "2025-10-23",
+    "customer": {
+      "id": "C024",
+      "segment": "Creator",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 2400
+    },
+    "returns": {
+      "actual": "2025-10-23",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 177,
+    "rentalId": "R0177",
+    "start": "2025-10-27",
+    "due": "2025-11-02",
+    "customer": {
+      "id": "C007",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 24300
+    },
+    "returns": {
+      "actual": "2025-11-03",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 178,
+    "rentalId": "R0178",
+    "start": "2025-10-26",
+    "due": "2025-10-28",
+    "customer": {
+      "id": "C040",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 12000
+    },
+    "returns": {
+      "actual": "2025-10-29",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 179,
+    "rentalId": "R0179",
+    "start": "2025-10-24",
+    "due": "2025-10-31",
+    "customer": {
+      "id": "C026",
+      "segment": "Freelancer",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 9450
+    },
+    "returns": {
+      "actual": "2025-10-31",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 180,
+    "rentalId": "R0180",
+    "start": "2025-10-20",
+    "due": "2025-10-26",
+    "customer": {
+      "id": "C003",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 10800
+    },
+    "returns": {
+      "actual": "2025-10-26",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 181,
+    "rentalId": "R0181",
+    "start": "2025-11-22",
+    "due": "2025-11-27",
+    "customer": {
+      "id": "C013",
+      "segment": "Production house",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E15",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-11-27",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 182,
+    "rentalId": "R0182",
+    "start": "2025-11-17",
+    "due": "2025-11-18",
+    "customer": {
+      "id": "C044",
+      "segment": "Creator",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E16",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 900
+    },
+    "returns": {
+      "actual": "2025-11-18",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 183,
+    "rentalId": "R0183",
+    "start": "2025-11-23",
+    "due": "2025-11-26",
+    "customer": {
+      "id": "C060",
+      "segment": "Creator",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E17",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 3600
+    },
+    "returns": {
+      "actual": "2025-11-26",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 184,
+    "rentalId": "R0184",
+    "start": "2025-11-28",
+    "due": "2025-12-04",
+    "customer": {
+      "id": "C025",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E18",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 6,
+      "discountPct": 10,
+      "amount": 24300
+    },
+    "returns": {
+      "actual": "2025-12-05",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 185,
+    "rentalId": "R0185",
+    "start": "2025-11-17",
+    "due": "2025-11-24",
+    "customer": {
+      "id": "C050",
+      "segment": "Freelancer",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E01",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 37800
+    },
+    "returns": {
+      "actual": "2025-11-24",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 186,
+    "rentalId": "R0186",
+    "start": "2025-11-28",
+    "due": "2025-12-01",
+    "customer": {
+      "id": "C027",
+      "segment": "Agency",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E02",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-12-01",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 187,
+    "rentalId": "R0187",
+    "start": "2025-11-25",
+    "due": "2025-11-26",
+    "customer": {
+      "id": "C050",
+      "segment": "Freelancer",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E03",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 1,
+      "discountPct": 0,
+      "amount": 2000
+    },
+    "returns": {
+      "actual": "2025-11-26",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 188,
+    "rentalId": "R0188",
+    "start": "2025-11-26",
+    "due": "2025-11-30",
+    "customer": {
+      "id": "C006",
+      "segment": "Freelancer",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 3600
+    },
+    "returns": {
+      "actual": "2025-11-30",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 189,
+    "rentalId": "R0189",
+    "start": "2025-11-28",
+    "due": "2025-11-30",
+    "customer": {
+      "id": "C048",
+      "segment": "Creator",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E05",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 2400
+    },
+    "returns": {
+      "actual": "2025-11-30",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 190,
+    "rentalId": "R0190",
+    "start": "2025-11-20",
+    "due": "2025-11-24",
+    "customer": {
+      "id": "C056",
+      "segment": "Creator",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E06",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 4,
+      "discountPct": 0,
+      "amount": 18000
+    },
+    "returns": {
+      "actual": "2025-11-24",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Bank transfer",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 191,
+    "rentalId": "R0191",
+    "start": "2025-11-25",
+    "due": "2025-11-28",
+    "customer": {
+      "id": "C017",
+      "segment": "Production house",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E07",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 18000
+    },
+    "returns": {
+      "actual": "2025-11-28",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 192,
+    "rentalId": "R0192",
+    "start": "2025-11-21",
+    "due": "2025-11-24",
+    "customer": {
+      "id": "C023",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E08",
+      "category": "Lens",
+      "model": "Prime 50",
+      "rate": 1500
+    },
+    "pricing": {
+      "days": 3,
+      "discountPct": 0,
+      "amount": 4500
+    },
+    "returns": {
+      "actual": "2025-11-24",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 3000
+    }
+  },
+  {
+    "_id": 193,
+    "rentalId": "R0193",
+    "start": "2025-11-28",
+    "due": "2025-11-30",
+    "customer": {
+      "id": "C035",
+      "segment": "Agency",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 4000
+    },
+    "returns": {
+      "actual": "2025-11-30",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 194,
+    "rentalId": "R0194",
+    "start": "2025-11-20",
+    "due": "2025-11-27",
+    "customer": {
+      "id": "C017",
+      "segment": "Production house",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E10",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 5670
+    },
+    "returns": {
+      "actual": "2025-11-27",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "Card",
+      "deposit": 1800
+    }
+  },
+  {
+    "_id": 195,
+    "rentalId": "R0195",
+    "start": "2025-11-19",
+    "due": "2025-11-21",
+    "customer": {
+      "id": "C001",
+      "segment": "Production house",
+      "city": "Mumbai"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 2400
+    },
+    "returns": {
+      "actual": "2025-11-21",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 196,
+    "rentalId": "R0196",
+    "start": "2025-11-22",
+    "due": "2025-11-24",
+    "customer": {
+      "id": "C055",
+      "segment": "Agency",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E12",
+      "category": "Drone",
+      "model": "Sky 4K",
+      "rate": 4500
+    },
+    "pricing": {
+      "days": 2,
+      "discountPct": 0,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-11-24",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 9000
+    }
+  },
+  {
+    "_id": 197,
+    "rentalId": "R0197",
+    "start": "2025-11-20",
+    "due": "2025-11-25",
+    "customer": {
+      "id": "C045",
+      "segment": "Production house",
+      "city": "Bengaluru"
+    },
+    "equipment": {
+      "id": "E13",
+      "category": "Camera",
+      "model": "Cine 6K",
+      "rate": 6000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 27000
+    },
+    "returns": {
+      "actual": "2025-11-25",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 12000
+    }
+  },
+  {
+    "_id": 198,
+    "rentalId": "R0009",
+    "start": "2025-01-04",
+    "due": "2025-01-09",
+    "customer": {
+      "id": "C042",
+      "segment": "Freelancer",
+      "city": "Delhi"
+    },
+    "equipment": {
+      "id": "E09",
+      "category": "Lighting",
+      "model": "LED 600",
+      "rate": 2000
+    },
+    "pricing": {
+      "days": 5,
+      "discountPct": 10,
+      "amount": 9000
+    },
+    "returns": {
+      "actual": "2025-01-09",
+      "delay": 0,
+      "condition": "Damaged"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 4000
+    }
+  },
+  {
+    "_id": 199,
+    "rentalId": "R0068",
+    "start": "2025-04-10",
+    "due": "2025-04-17",
+    "customer": {
+      "id": "C003",
+      "segment": "Agency",
+      "city": "Hyderabad"
+    },
+    "equipment": {
+      "id": "E11",
+      "category": "Stabilizer",
+      "model": "Axis 3",
+      "rate": 1200
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 7560
+    },
+    "returns": {
+      "actual": "2025-04-17",
+      "delay": 0,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Unpaid",
+      "method": null,
+      "deposit": 2400
+    }
+  },
+  {
+    "_id": 200,
+    "rentalId": "R0131",
+    "start": "2025-08-21",
+    "due": "2025-08-28",
+    "customer": {
+      "id": "C049",
+      "segment": "Production house",
+      "city": "Chennai"
+    },
+    "equipment": {
+      "id": "E04",
+      "category": "Audio",
+      "model": "Boom Pro",
+      "rate": 900
+    },
+    "pricing": {
+      "days": 7,
+      "discountPct": 10,
+      "amount": 5670
+    },
+    "returns": {
+      "actual": "2025-08-29",
+      "delay": 1,
+      "condition": "Good"
+    },
+    "payment": {
+      "status": "Paid",
+      "method": "UPI",
+      "deposit": 1800
+    }
+  }
+]

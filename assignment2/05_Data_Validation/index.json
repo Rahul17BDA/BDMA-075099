@@ -1,0 +1,15 @@
+{
+  "V01": "Coverage",
+  "V02": "Repeated local hours",
+  "V03": "Missing or empty leaves",
+  "V04": "Wrong BSON types",
+  "V05": "Invalid labels",
+  "V06": "Out of bounds",
+  "V07": "Slot date, hour or weekday mismatch",
+  "V08": "Dates without 24 rows",
+  "V09": "Rentals during non-service",
+  "V10": "Service coverage",
+  "V11": "Zero relative humidity for review",
+  "V12": "High volume review at 3000 or more",
+  "V13": "Operating coverage for each season"
+}

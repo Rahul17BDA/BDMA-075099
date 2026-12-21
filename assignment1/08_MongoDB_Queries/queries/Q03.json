@@ -1,0 +1,17 @@
+{
+  "filter": {
+    "returns.delay": {
+      "$gt": 0
+    }
+  },
+  "projection": {
+    "_id": 0,
+    "rentalId": 1,
+    "customer.id": 1,
+    "returns.delay": 1
+  },
+  "sort": {
+    "returns.delay": -1,
+    "rentalId": 1
+  }
+}

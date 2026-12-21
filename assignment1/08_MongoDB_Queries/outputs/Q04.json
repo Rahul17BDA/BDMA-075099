@@ -1,0 +1,47 @@
+[
+  {
+    "rentalId": "R0007",
+    "equipment": {
+      "model": "Cine 6K"
+    },
+    "pricing": {
+      "amount": 37800
+    }
+  },
+  {
+    "rentalId": "R0026",
+    "equipment": {
+      "model": "Cine 6K"
+    },
+    "pricing": {
+      "amount": 37800
+    }
+  },
+  {
+    "rentalId": "R0058",
+    "equipment": {
+      "model": "Cine 6K"
+    },
+    "pricing": {
+      "amount": 37800
+    }
+  },
+  {
+    "rentalId": "R0070",
+    "equipment": {
+      "model": "Cine 6K"
+    },
+    "pricing": {
+      "amount": 37800
+    }
+  },
+  {
+    "rentalId": "R0185",
+    "equipment": {
+      "model": "Cine 6K"
+    },
+    "pricing": {
+      "amount": 37800
+    }
+  }
+]

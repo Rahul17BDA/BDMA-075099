@@ -1,0 +1,20 @@
+[
+  {
+    "$group": {
+      "_id": "$equipment.model",
+      "bookings": {
+        "$sum": 1
+      },
+      "days": {
+        "$sum": "$pricing.days"
+      }
+    }
+  },
+  {
+    "$sort": {
+      "bookings": -1,
+      "days": -1,
+      "_id": 1
+    }
+  }
+]

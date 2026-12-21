@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "Delhi",
+    "bookings": 51
+  },
+  {
+    "_id": "Bengaluru",
+    "bookings": 41
+  },
+  {
+    "_id": "Mumbai",
+    "bookings": 41
+  },
+  {
+    "_id": "Chennai",
+    "bookings": 32
+  },
+  {
+    "_id": "Hyderabad",
+    "bookings": 32
+  }
+]

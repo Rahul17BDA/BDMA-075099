@@ -1,0 +1,56 @@
+[
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$set": {
+      "row": "$_id"
+    }
+  },
+  {
+    "$group": {
+      "_id": "$rentalId",
+      "rows": {
+        "$push": "$row"
+      },
+      "versions": {
+        "$addToSet": {
+          "$unsetField": {
+            "field": "_id",
+            "input": {
+              "$unsetField": {
+                "field": "row",
+                "input": "$$ROOT"
+              }
+            }
+          }
+        }
+      },
+      "n": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$match": {
+      "n": {
+        "$gt": 1
+      }
+    }
+  },
+  {
+    "$project": {
+      "rows": 1,
+      "versions": {
+        "$size": "$versions"
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  }
+]

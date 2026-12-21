@@ -1,0 +1,16 @@
+[
+  {
+    "$group": {
+      "_id": "$equipment.category",
+      "billed": {
+        "$sum": "$pricing.amount"
+      }
+    }
+  },
+  {
+    "$sort": {
+      "billed": -1,
+      "_id": 1
+    }
+  }
+]

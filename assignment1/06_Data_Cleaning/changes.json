@@ -1,0 +1,113 @@
+[
+  {
+    "_id": 4,
+    "key": "R0004",
+    "field": "city",
+    "before": "missing",
+    "after": "Chennai",
+    "reason": "Unique profile city"
+  },
+  {
+    "_id": 13,
+    "key": "R0013",
+    "field": "rate",
+    "before": "6000",
+    "after": 6000,
+    "reason": "Numeric daily rate"
+  },
+  {
+    "_id": 25,
+    "key": "R0025",
+    "field": "city",
+    "before": "missing",
+    "after": "Chennai",
+    "reason": "Unique profile city"
+  },
+  {
+    "_id": 32,
+    "key": "R0032",
+    "field": "category",
+    "before": " camera ",
+    "after": "Camera",
+    "reason": "Canonical spelling"
+  },
+  {
+    "_id": 50,
+    "key": "R0050",
+    "field": "deposit",
+    "before": -9000,
+    "after": 9000,
+    "reason": "Two daily rates"
+  },
+  {
+    "_id": 58,
+    "key": "R0058",
+    "field": "category",
+    "before": " camera ",
+    "after": "Camera",
+    "reason": "Canonical spelling"
+  },
+  {
+    "_id": 65,
+    "key": "R0065",
+    "field": "city",
+    "before": "missing",
+    "after": "Chennai",
+    "reason": "Unique profile city"
+  },
+  {
+    "_id": 89,
+    "key": "R0089",
+    "field": "deposit",
+    "before": -12000,
+    "after": 12000,
+    "reason": "Two daily rates"
+  },
+  {
+    "_id": 94,
+    "key": "R0094",
+    "field": "rate",
+    "before": "1200",
+    "after": 1200,
+    "reason": "Numeric daily rate"
+  },
+  {
+    "_id": 102,
+    "key": "R0102",
+    "field": "due",
+    "before": "2025-02-30",
+    "after": "2025-06-18",
+    "reason": "Pickup plus booked days"
+  },
+  {
+    "_id": 117,
+    "key": "R0117",
+    "field": "amount",
+    "before": 11300,
+    "after": 10800,
+    "reason": "Contract after discount"
+  },
+  {
+    "_id": 166,
+    "key": "R0166",
+    "field": "amount",
+    "before": 32900,
+    "after": 32400,
+    "reason": "Contract after discount"
+  },
+  {
+    "_id": 198,
+    "key": "R0009",
+    "action": "Remove identical later copy"
+  },
+  {
+    "_id": 199,
+    "key": "R0068",
+    "action": "Remove identical later copy"
+  },
+  {
+    "_id": 200,
+    "key": "R0131",
+    "action": "Remove identical later copy"
+  }
+]

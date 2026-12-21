@@ -1,0 +1,48 @@
+[
+  {
+    "$match": {
+      "$or": [
+        {
+          "payment.deposit": {
+            "$lt": 0
+          }
+        },
+        {
+          "pricing.days": {
+            "$lt": 1
+          }
+        },
+        {
+          "pricing.days": {
+            "$gt": 14
+          }
+        },
+        {
+          "pricing.amount": {
+            "$lte": 0
+          }
+        },
+        {
+          "returns.delay": {
+            "$lt": 0
+          }
+        },
+        {
+          "equipment.rate": {
+            "$lte": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

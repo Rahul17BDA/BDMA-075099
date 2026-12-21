@@ -1,0 +1,20 @@
+[
+  {
+    "$match": {
+      "payment.status": "Unpaid",
+      "payment.method": {
+        "$type": 10
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "$match": {
+      "$or": [
+        {
+          "payment.status": "Paid",
+          "payment.method": {
+            "$nin": [
+              "UPI",
+              "Card",
+              "Bank transfer"
+            ]
+          }
+        },
+        {
+          "payment.status": "Unpaid",
+          "payment.method": {
+            "$ne": null
+          }
+        }
+      ]
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

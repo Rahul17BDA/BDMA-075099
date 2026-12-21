@@ -1,0 +1,19 @@
+[
+  {
+    "$match": {
+      "pricing.days": {
+        "$gt": 7
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "$match": {
+      "$expr": {
+        "$or": [
+          {
+            "$ne": [
+              "$start",
+              {
+                "$dateToString": {
+                  "date": {
+                    "$dateFromString": {
+                      "dateString": "$start",
+                      "format": "%Y-%m-%d",
+                      "onError": null,
+                      "onNull": null
+                    }
+                  },
+                  "format": "%Y-%m-%d"
+                }
+              }
+            ]
+          },
+          {
+            "$lt": [
+              "$start",
+              "2025-01-01"
+            ]
+          },
+          {
+            "$gt": [
+              "$start",
+              "2025-12-31"
+            ]
+          },
+          {
+            "$ne": [
+              "$due",
+              {
+                "$dateToString": {
+                  "date": {
+                    "$dateFromString": {
+                      "dateString": "$due",
+                      "format": "%Y-%m-%d",
+                      "onError": null,
+                      "onNull": null
+                    }
+                  },
+                  "format": "%Y-%m-%d"
+                }
+              }
+            ]
+          },
+          {
+            "$lt": [
+              "$due",
+              "2025-01-01"
+            ]
+          },
+          {
+            "$gt": [
+              "$due",
+              "2025-12-31"
+            ]
+          },
+          {
+            "$ne": [
+              "$returns.actual",
+              {
+                "$dateToString": {
+                  "date": {
+                    "$dateFromString": {
+                      "dateString": "$returns.actual",
+                      "format": "%Y-%m-%d",
+                      "onError": null,
+                      "onNull": null
+                    }
+                  },
+                  "format": "%Y-%m-%d"
+                }
+              }
+            ]
+          },
+          {
+            "$lt": [
+              "$returns.actual",
+              "2025-01-01"
+            ]
+          },
+          {
+            "$gt": [
+              "$returns.actual",
+              "2025-12-31"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

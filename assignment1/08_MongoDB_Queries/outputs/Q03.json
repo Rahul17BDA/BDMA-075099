@@ -1,0 +1,335 @@
+[
+  {
+    "rentalId": "R0015",
+    "customer": {
+      "id": "C058"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0025",
+    "customer": {
+      "id": "C054"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0051",
+    "customer": {
+      "id": "C007"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0060",
+    "customer": {
+      "id": "C047"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0070",
+    "customer": {
+      "id": "C043"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0073",
+    "customer": {
+      "id": "C007"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0074",
+    "customer": {
+      "id": "C011"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0079",
+    "customer": {
+      "id": "C018"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0080",
+    "customer": {
+      "id": "C051"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0087",
+    "customer": {
+      "id": "C035"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0106",
+    "customer": {
+      "id": "C007"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0116",
+    "customer": {
+      "id": "C036"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0146",
+    "customer": {
+      "id": "C041"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0155",
+    "customer": {
+      "id": "C037"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0160",
+    "customer": {
+      "id": "C020"
+    },
+    "returns": {
+      "delay": 2
+    }
+  },
+  {
+    "rentalId": "R0005",
+    "customer": {
+      "id": "C024"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0022",
+    "customer": {
+      "id": "C042"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0026",
+    "customer": {
+      "id": "C007"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0031",
+    "customer": {
+      "id": "C054"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0049",
+    "customer": {
+      "id": "C042"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0062",
+    "customer": {
+      "id": "C050"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0067",
+    "customer": {
+      "id": "C058"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0075",
+    "customer": {
+      "id": "C042"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0086",
+    "customer": {
+      "id": "C023"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0089",
+    "customer": {
+      "id": "C005"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0110",
+    "customer": {
+      "id": "C049"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0112",
+    "customer": {
+      "id": "C042"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0131",
+    "customer": {
+      "id": "C049"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0132",
+    "customer": {
+      "id": "C058"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0139",
+    "customer": {
+      "id": "C031"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0140",
+    "customer": {
+      "id": "C022"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0142",
+    "customer": {
+      "id": "C014"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0152",
+    "customer": {
+      "id": "C054"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0171",
+    "customer": {
+      "id": "C025"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0177",
+    "customer": {
+      "id": "C007"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0178",
+    "customer": {
+      "id": "C040"
+    },
+    "returns": {
+      "delay": 1
+    }
+  },
+  {
+    "rentalId": "R0184",
+    "customer": {
+      "id": "C025"
+    },
+    "returns": {
+      "delay": 1
+    }
+  }
+]

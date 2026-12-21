@@ -1,0 +1,68 @@
+[
+  {
+    "$match": {
+      "$or": [
+        {
+          "customer.segment": {
+            "$nin": [
+              "Production house",
+              "Freelancer",
+              "Agency",
+              "Creator"
+            ]
+          }
+        },
+        {
+          "equipment.category": {
+            "$nin": [
+              "Camera",
+              "Lens",
+              "Lighting",
+              "Audio",
+              "Stabilizer",
+              "Drone"
+            ]
+          }
+        },
+        {
+          "returns.condition": {
+            "$nin": [
+              "Good",
+              "Damaged"
+            ]
+          }
+        },
+        {
+          "payment.status": {
+            "$nin": [
+              "Paid",
+              "Unpaid"
+            ]
+          }
+        },
+        {
+          "customer.city": {
+            "$nin": [
+              "Mumbai",
+              "Delhi",
+              "Hyderabad",
+              "Chennai",
+              "Bengaluru",
+              null
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  },
+  {
+    "$project": {
+      "rentalId": 1
+    }
+  }
+]

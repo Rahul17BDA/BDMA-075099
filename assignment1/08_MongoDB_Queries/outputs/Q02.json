@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "Cine 6K",
+    "bookings": 33,
+    "days": 146
+  },
+  {
+    "_id": "LED 600",
+    "bookings": 33,
+    "days": 137
+  },
+  {
+    "_id": "Sky 4K",
+    "bookings": 33,
+    "days": 135
+  },
+  {
+    "_id": "Axis 3",
+    "bookings": 33,
+    "days": 131
+  },
+  {
+    "_id": "Boom Pro",
+    "bookings": 33,
+    "days": 112
+  },
+  {
+    "_id": "Prime 50",
+    "bookings": 32,
+    "days": 130
+  }
+]

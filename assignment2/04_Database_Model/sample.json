@@ -1,0 +1,30 @@
+{
+  "_id": 1,
+  "slot": "2017-12-01T00",
+  "rentals": 254,
+  "calendar": {
+    "date": "2017-12-01",
+    "hour": 0,
+    "weekday": 5,
+    "season": "Winter",
+    "holiday": "No Holiday"
+  },
+  "service": "Yes",
+  "weather": {
+    "temp": -5.2,
+    "humidity": 37,
+    "wind": 2.2,
+    "visibility": 2000,
+    "dew": -17.6,
+    "solar": 0,
+    "rain": 0,
+    "snow": 0
+  },
+  "eligible": true,
+  "reviewHumidity": false,
+  "highVolume": false,
+  "dayType": "Weekday",
+  "tempBand": "1 Below 0",
+  "precip": "Dry",
+  "humidityBand": "1 Below 40"
+}

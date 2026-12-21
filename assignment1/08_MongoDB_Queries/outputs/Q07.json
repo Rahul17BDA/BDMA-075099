@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "Camera",
+    "meanDays": 4.424242424242424
+  },
+  {
+    "_id": "Lighting",
+    "meanDays": 4.151515151515151
+  },
+  {
+    "_id": "Drone",
+    "meanDays": 4.090909090909091
+  },
+  {
+    "_id": "Lens",
+    "meanDays": 4.0625
+  },
+  {
+    "_id": "Stabilizer",
+    "meanDays": 3.9696969696969697
+  },
+  {
+    "_id": "Audio",
+    "meanDays": 3.393939393939394
+  }
+]

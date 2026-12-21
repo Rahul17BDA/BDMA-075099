@@ -1,0 +1,18 @@
+[
+  {
+    "$group": {
+      "_id": "$customer.id",
+      "cities": {
+        "$addToSet": "$customer.city"
+      },
+      "rows": {
+        "$push": "$_id"
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  }
+]
